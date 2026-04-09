@@ -1,0 +1,11 @@
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Domain\bin\Debug\net9.0\ApacTest.Domain.deps.json
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Domain\bin\Debug\net9.0\ApacTest.Domain.dll
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Domain\bin\Debug\net9.0\ApacTest.Domain.pdb
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Domain\obj\Debug\net9.0\ApacTest.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Domain\obj\Debug\net9.0\ApacTest.Domain.AssemblyInfoInputs.cache
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Domain\obj\Debug\net9.0\ApacTest.Domain.AssemblyInfo.cs
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Domain\obj\Debug\net9.0\ApacTest.Domain.csproj.CoreCompileInputs.cache
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Domain\obj\Debug\net9.0\ApacTest.Domain.dll
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Domain\obj\Debug\net9.0\refint\ApacTest.Domain.dll
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Domain\obj\Debug\net9.0\ApacTest.Domain.pdb
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Domain\obj\Debug\net9.0\ref\ApacTest.Domain.dll

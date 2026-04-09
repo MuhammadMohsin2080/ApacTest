@@ -1,0 +1,15 @@
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Application\bin\Debug\net8.0\ApacTest.Application.deps.json
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Application\bin\Debug\net8.0\ApacTest.Application.dll
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Application\bin\Debug\net8.0\ApacTest.Application.pdb
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Application\bin\Debug\net8.0\ApacTest.Domain.dll
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Application\bin\Debug\net8.0\ApacTest.Domain.pdb
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Application\obj\Debug\net8.0\ApacTest.Application.csproj.AssemblyReference.cache
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Application\obj\Debug\net8.0\ApacTest.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Application\obj\Debug\net8.0\ApacTest.Application.AssemblyInfoInputs.cache
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Application\obj\Debug\net8.0\ApacTest.Application.AssemblyInfo.cs
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Application\obj\Debug\net8.0\ApacTest.Application.csproj.CoreCompileInputs.cache
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Application\obj\Debug\net8.0\ApacTest.2AADCE6C.Up2Date
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Application\obj\Debug\net8.0\ApacTest.Application.dll
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Application\obj\Debug\net8.0\refint\ApacTest.Application.dll
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Application\obj\Debug\net8.0\ApacTest.Application.pdb
+C:\Users\mmohsin.liaqat\Desktop\APAC\Test\src\ApacTest.Application\obj\Debug\net8.0\ref\ApacTest.Application.dll
